@@ -1,0 +1,15 @@
+# Folder gambar layanan HRLShoesCare.
+#
+# Letakkan file gambar di folder ini dengan nama berikut (format .jpg):
+#   fast-clean.jpg
+#   deep-clean.jpg
+#   hard-clean.jpg
+#   women-shoes.jpg
+#   unyellowing.jpg
+#   rewhitening.jpg
+#   repaint.jpg
+#   glue-minor-repair.jpg
+#   bag-clean.jpg
+#
+# Nama file mengikuti slug dari kolom `nama_layanan` pada tabel `layanan`.
+# Selama file belum ada, halaman akan menampilkan placeholder otomatis.
